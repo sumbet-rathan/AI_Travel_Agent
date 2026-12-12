@@ -1,0 +1,12 @@
+langgraph
+langchain-core
+langchain-openai
+openai
+langgraph-checkpoint-postgres
+psycopg[binary,pool]
+tavily-python
+requests
+python-dotenv
+streamlit
+mcp
+pytest
